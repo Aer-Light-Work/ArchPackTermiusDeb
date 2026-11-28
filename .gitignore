@@ -1,0 +1,8 @@
+src/
+pkg/
+*.pkg.tar.zst
+*.deb
+Packages
+pacman-db/
+run-namcap.py
+pacman.conf
